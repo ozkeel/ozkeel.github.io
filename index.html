@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ozkeel</title>
+<meta name="description" content="Ozkeel makes small, dependable apps for Android and Windows. No ads, no accounts, data stays on your device.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23134e4a'/%3E%3Cpath d='M7 12h18l-4 9H11z' fill='%23f0fdfa'/%3E%3Cpath d='M16 21v5' stroke='%23f0fdfa' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>
+  :root {
+    --bg: #f7f6f2;
+    --surface: #ffffff;
+    --text: #1c1f1e;
+    --muted: #5b6360;
+    --line: #e2e0da;
+    --accent: #0f766e;
+    --accent-soft: #e6f2f0;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #111413;
+      --surface: #191d1c;
+      --text: #e9ecea;
+      --muted: #9aa5a1;
+      --line: #2a302e;
+      --accent: #5eead4;
+      --accent-soft: #15302c;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  main { max-width: 680px; margin: 0 auto; padding: 72px 20px 48px; }
+  .mark { display: flex; align-items: center; gap: 12px; }
+  .mark svg { flex: none; }
+  h1 { font-size: 2.4rem; line-height: 1.1; letter-spacing: -0.02em; margin: 0; }
+  .say { color: var(--muted); font-size: 0.95rem; margin: 4px 0 0; }
+  .lead { font-size: 1.2rem; margin: 32px 0 8px; }
+  .why { color: var(--muted); margin: 0 0 48px; }
+  h2 {
+    font-size: 0.8rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em;
+    color: var(--muted); margin: 0 0 14px;
+  }
+  .apps { display: grid; gap: 14px; margin: 0 0 48px; padding: 0; list-style: none; }
+  .app {
+    background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 18px 20px;
+  }
+  .app h3 { margin: 0; font-size: 1.1rem; display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+  .tag {
+    font-size: 0.75rem; font-weight: 600; color: var(--accent); background: var(--accent-soft);
+    border-radius: 999px; padding: 2px 10px;
+  }
+  .app p { margin: 6px 0 0; color: var(--muted); }
+  .promise { margin: 0 0 48px; padding-left: 20px; }
+  .promise li { margin: 4px 0; }
+  a { color: var(--accent); text-underline-offset: 3px; }
+  .contact { margin: 0 0 48px; }
+  footer {
+    border-top: 1px solid var(--line); padding-top: 20px; color: var(--muted); font-size: 0.85rem;
+  }
+  footer p { margin: 4px 0; }
+  @media (max-width: 480px) {
+    main { padding-top: 48px; }
+    h1 { font-size: 2rem; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header class="mark">
+    <svg width="44" height="44" viewBox="0 0 32 32" aria-hidden="true">
+      <rect width="32" height="32" rx="7" fill="#134e4a"/>
+      <path d="M7 12h18l-4 9H11z" fill="#f0fdfa"/>
+      <path d="M16 21v5" stroke="#f0fdfa" stroke-width="2.5" stroke-linecap="round"/>
+    </svg>
+    <div>
+      <h1>Ozkeel</h1>
+      <p class="say">Said OZ-keel</p>
+    </div>
+  </header>
+
+  <p class="lead">Small, dependable apps for Android and Windows.</p>
+  <p class="why">A keel is the backbone along the bottom of a boat. It keeps the boat steady and on course. That's the aim for every Ozkeel app: do one job well, and keep doing it.</p>
+
+  <h2>Apps</h2>
+  <ul class="apps">
+    <li class="app">
+      <h3>Buds Control <span class="tag">Coming soon</span></h3>
+      <p>Control your wireless earbuds from a Windows PC or an Android phone: noise control, equaliser and battery levels.</p>
+    </li>
+    <li class="app">
+      <h3>OBD car app <span class="tag">Coming soon</span></h3>
+      <p>A live dashboard and trip recorder for cars, using a standard ELM327 OBD-II adapter. Built for Android head units and phones.</p>
+    </li>
+  </ul>
+
+  <h2>What you can expect</h2>
+  <ul class="promise">
+    <li>No ads and no tracking.</li>
+    <li>No account needed.</li>
+    <li>Your data stays on your device.</li>
+  </ul>
+
+  <h2>Contact</h2>
+  <p class="contact"><a href="mailto:adithyananil.dev@gmail.com">adithyananil.dev@gmail.com</a></p>
+
+  <footer>
+    <p>Ozkeel is a sole proprietorship registered in Kerala, India. Udyam registration UDYAM-KL-07-0072730.</p>
+    <p>This site sets no cookies and loads nothing from other websites.</p>
+    <p>&copy; 2026 Ozkeel</p>
+  </footer>
+</main>
+</body>
+</html>
